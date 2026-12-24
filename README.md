@@ -67,6 +67,17 @@ Para evitar **alarme falso**, se a própria Placa 2 perder o Wi-Fi, o contador d
 - App **ntfy** no celular (gratuito, Android e iPhone)
 - **Arduino IDE** com o pacote de placas do ESP8266
 
+### A placa usada
+
+<p align="center">
+  <img src="imagens/esp8266-nodemcu.png" alt="Placa NodeMCU com ESP8266" width="220">
+</p>
+
+Placa **NodeMCU com módulo ESP8266** (ESP8266MOD), com Wi-Fi 2,4 GHz embutido. Na parte de baixo ficam o conector micro USB e dois botões:
+
+- **FLASH**: segure durante a gravação se a Arduino IDE ficar presa em "Connecting..."
+- **RST**: reinicia a placa
+
 ## Instalação passo a passo
 
 ### 1. Preparar a Arduino IDE
@@ -202,6 +213,8 @@ monitor-energia-esp8266/
 ├── placa2_nobreak/
 │   ├── placa2_nobreak.ino    código da placa que fica no nobreak
 │   └── config.h.example      modelo das credenciais (Wi-Fi e tópico)
+├── imagens/
+│   └── esp8266-nodemcu.png   foto da placa usada
 ├── .gitignore                ignora o config.h com seus dados
 ├── LICENSE
 └── README.md
