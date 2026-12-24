@@ -1,0 +1,9 @@
+// Copie este arquivo para "config.h" (na mesma pasta) e preencha.
+// O config.h esta no .gitignore e nunca vai para o GitHub.
+
+#define WIFI_REDE  "NOME_DO_SEU_WIFI"   // precisa ser 2,4 GHz
+#define WIFI_SENHA "SENHA_DO_SEU_WIFI"
+
+// Nome do topico do ntfy. Quem souber o nome le seus avisos,
+// entao use algo longo e dificil de adivinhar.
+#define NTFY_TOPICO "troque-por-um-nome-unico-e-longo"
